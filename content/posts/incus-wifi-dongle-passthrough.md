@@ -17,17 +17,7 @@ access point as its own client, because Wi-Fi association is a property of the r
 bridge is layer 2 and 3; Wi-Fi client auth is layer 1 with a handshake. So if you want the container
 to show up on the AP as its own device, you hand it the physical dongle and let it do the talking.
 
-```
- HOST                                    CONTAINER (privileged)
- ┌───────────────────────────┐          ┌───────────────────────────┐
- │ USB Wi-Fi dongle          │          │ wlan0  (nictype=physical) │
- │   phy0  ── passthrough ───┼─────────►│   wpa_supplicant          │
- │                           │          │   dhclient → AP           │
- │ (no host Wi-Fi client)    │          │                           │
- └───────────────────────────┘          └────────────┬──────────────┘
-                                                     │
-                                            [ Wi-Fi AP / router ]
-```
+![Incus Wi-Fi dongle passthrough (Excalidraw)](/images/wifi-passthrough-excalidraw.png)
 
 Once passed through, the dongle vanishes from the host's network stack and reappears inside the
 container as `wlan0`. The host can't use that radio while it's gone, which is exactly the point:
