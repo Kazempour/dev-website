@@ -51,12 +51,7 @@ You don't need to memorize the whole API. The daily drivers:
 
 ## A useful mental model
 
-```
-Ingress  ──►  Service  ──►  (Pods from a) Deployment
-                                  │
-                          controlled by the
-                       control plane's reconcilers
-```
+![Kubernetes flow: Ingress → Service → Deployment, controlled by the control plane](/images/kubernetes-drawio.png)
 
 Requests flow down, Ingress to Service to Pod. Desired state flows up: you write a Deployment, the
 controller makes pods, the scheduler places them, the kubelet runs them.

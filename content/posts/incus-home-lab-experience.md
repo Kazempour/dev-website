@@ -104,17 +104,7 @@ docker run -d -p 8080:80 nginx
 
 I dropped clustering and now run each host as a standalone Incus server, split by architecture:
 
-```
- amd64 host (incusd)          arm64 host (incusd)
- ┌────────────────────┐       ┌─────────────────────┐
- │ VMs (x86 guests)   │       │ lightweight LXCs    │
- │ heavier x86 svc    │       │ (DNS, Go services,  │
- │                    │       │  homelab odds/ends) │
- └─────────┬──────────┘       └───────────┬─────────┘
-           │ incusbr0                     │ incusbr0
-           │                              │
-         [     trusted LAN 10.10.1.0/24     ]──[ switch ]──[ router ]
-```
+![Incus home-lab: amd64 and arm64 standalone hosts on the trusted LAN](/images/homelab-drawio.png)
 
 The amd64 host carries the heavier services and the VMs that need x86. The arm64 host carries
 lightweight always-on LXC containers, DNS, small Go services, the odds and ends. I've made peace with a

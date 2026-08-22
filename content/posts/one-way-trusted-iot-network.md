@@ -62,43 +62,7 @@ subnet router for `172.16.1.0/24`.
 
 ## The architecture that worked
 
-```
-                              INTERNET
-                                 │
-                    ┌────────────┴─────────────┐
-                    │   ISP Router: Calix      │
-                    │   Gigaspire (EXOS)       │
-                    │  (DHCP: trusted OFF,     │
-                    │   guest ON)              │
-                    └──────────────────────────┘
-                       │                │
-         TRUSTED Wi-Fi │                │ GUEST Wi-Fi (isolated)
-         10.10.1.0/24  │                │ 192.168.0.0/24
-                       │                │
-          ┌────────────┴───┐            │
-          │ Trusted devices│            │
-          │ (laptop/phone) │            │
-          │ + Tailscale    │            │
-          │   client       │            │
-          └────────────────┘            │
-                  │ (Tailscale tunnel)  │
-                  │  to 172.16.1.0/24   │
-                  ▼                     │
-          ┌─────────────────────────────┴───────────┐
-          │ OpenWrt (IoT GW/AP + Tailscale subnet   │
-          │          router)                        │
-          │  WAN  = 192.168.0.x  (guest side)       │
-          │  LAN  = 172.16.1.1 (IoT Wi-Fi)          │
-          │  Tailscale advertises 172.16.1.0/24     │
-          └─────────────────────────────────────────┘
-                       │
-                 IOT Wi-Fi SSID
-                       │
-              ┌────────┴─────────┐
-              │ IoT devices      │
-              │ 172.16.1.0/24    │
-              └──────────────────┘
-```
+![One-way trusted→IoT network: Calix, trusted devices, OpenWrt subnet router, IoT](/images/iot-drawio.png)
 
 Trusted devices join my Tailscale tailnet and get a route to `172.16.1.0/24` through the OpenWrt subnet
 router. IoT devices stay behind OpenWrt, which itself sits on the isolated guest LAN.
