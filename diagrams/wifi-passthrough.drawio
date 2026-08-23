@@ -1,10 +1,57 @@
-<mxfile host="app.diagrams.net" modified="2026-08-22" agent="hermes-agent" version="24.0" type="device">
+<mxfile host="Electron" agent="hermes-agent">
   <diagram id="wifi-passthrough" name="wifi-passthrough">
-    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="550" math="0" shadow="0">
+    <mxGraphModel dx="809" dy="468" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="550" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="c1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="80" y="120" width="2" height="170" as="geometry"/></mxCell><mxCell id="c2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="500" y="120" width="2" height="170" as="geometry"/></mxCell><mxCell id="c3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="500" y="380" width="2" height="80" as="geometry"/></mxCell><mxCell id="c4" value="HOST (incusd)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="163" y="151" width="95" height="18" as="geometry"/></mxCell><mxCell id="c5" value="USB Wi-Fi dongle" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="152" y="186" width="116" height="18" as="geometry"/></mxCell><mxCell id="c6" value="phy0 (physical radio)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="134" y="209" width="153" height="18" as="geometry"/></mxCell><mxCell id="c7" value="no host Wi-Fi client" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="137" y="232" width="146" height="18" as="geometry"/></mxCell><mxCell id="c8" value="device passthrough" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#c9d1d9;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="354" y="179" width="131" height="18" as="geometry"/></mxCell><mxCell id="c9" value="CONTAINER (privileged)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="550" y="151" width="160" height="18" as="geometry"/></mxCell><mxCell id="c10" value="wlan0 (nictype=physical)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="543" y="186" width="175" height="18" as="geometry"/></mxCell><mxCell id="c11" value="wpa_supplicant" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="579" y="209" width="102" height="18" as="geometry"/></mxCell><mxCell id="c12" value="+ dhclient -&amp;gt; AP" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="561" y="232" width="138" height="18" as="geometry"/></mxCell><mxCell id="c13" value="Wi-Fi AP / router" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="568" y="416" width="124" height="18" as="geometry"/></mxCell>
+        <mxCell id="JV4L5B_pVsf1cxcLXzPh-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="341.5" y="195" as="sourcePoint" />
+            <mxPoint x="502" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="170" width="260" x="80" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="JV4L5B_pVsf1cxcLXzPh-3" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="170" width="260" x="500.5" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="80" width="230" x="515.5" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="HOST (incusd)" vertex="1">
+          <mxGeometry height="18" width="95" x="163" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="USB Wi-Fi dongle" vertex="1">
+          <mxGeometry height="18" width="116" x="152" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="phy0 (physical radio)" vertex="1">
+          <mxGeometry height="18" width="153" x="134" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="no host Wi-Fi client" vertex="1">
+          <mxGeometry height="18" width="146" x="137" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=light-dark(#C9D1D9,#E6E6E6);align=center;verticalAlign=middle;" value="device passthrough" vertex="1">
+          <mxGeometry height="18" width="131" x="353.5" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="CONTAINER (privileged)" vertex="1">
+          <mxGeometry height="18" width="160" x="550" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="wlan0 (nictype=physical)" vertex="1">
+          <mxGeometry height="18" width="175" x="543" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="wpa_supplicant" vertex="1">
+          <mxGeometry height="18" width="102" x="579" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="+ dhclient -&amp;gt; AP" vertex="1">
+          <mxGeometry height="18" width="138" x="561" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="Wi-Fi AP / router" vertex="1">
+          <mxGeometry height="18" width="124" x="568" y="416" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

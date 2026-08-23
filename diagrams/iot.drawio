@@ -1,10 +1,92 @@
-<mxfile host="app.diagrams.net" modified="2026-08-22" agent="hermes-agent" version="24.0" type="device">
+<mxfile host="Electron" agent="hermes-agent">
   <diagram id="iot" name="iot">
-    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="550" math="0" shadow="0">
+    <mxGraphModel dx="809" dy="468" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="550" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="c1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="405" y="70" width="85" height="26" as="geometry"/></mxCell><mxCell id="c2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="270" y="150" width="2" height="120" as="geometry"/></mxCell><mxCell id="c3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="110" y="350" width="2" height="95" as="geometry"/></mxCell><mxCell id="c4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e8;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="490" y="350" width="2" height="95" as="geometry"/></mxCell><mxCell id="c5" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="230" y="560" width="2" height="130" as="geometry"/></mxCell><mxCell id="c6" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3bf;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="310" y="750" width="2" height="55" as="geometry"/></mxCell><mxCell id="c7" value="INTERNET" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#c9d1d9;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="416" y="67" width="58" height="18" as="geometry"/></mxCell><mxCell id="c8" value="ISP Router: Calix" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="368" y="186" width="124" height="18" as="geometry"/></mxCell><mxCell id="c9" value="Gigaspire (EXOS)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="372" y="207" width="116" height="18" as="geometry"/></mxCell><mxCell id="c10" value="(DHCP: trusted OFF, guest ON)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="324" y="228" width="211" height="18" as="geometry"/></mxCell><mxCell id="c11" value="TRUSTED Wi-Fi" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="193" y="374" width="95" height="18" as="geometry"/></mxCell><mxCell id="c12" value="10.10.1.0/24" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="196" y="394" width="87" height="18" as="geometry"/></mxCell><mxCell id="c13" value="(laptop/phone + Tailscale client)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="120" y="414" width="240" height="18" as="geometry"/></mxCell><mxCell id="c14" value="GUEST Wi-Fi" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="580" y="374" width="80" height="18" as="geometry"/></mxCell><mxCell id="c15" value="192.168.0.0/24" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="569" y="394" width="102" height="18" as="geometry"/></mxCell><mxCell id="c16" value="(isolated from trusted)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="536" y="414" width="167" height="18" as="geometry"/></mxCell><mxCell id="c17" value="OpenWrt (IoT GW/AP +" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="357" y="591" width="146" height="18" as="geometry"/></mxCell><mxCell id="c18" value="Tailscale subnet router)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="343" y="611" width="175" height="18" as="geometry"/></mxCell><mxCell id="c19" value="WAN = 192.168.0.x (guest side)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="321" y="631" width="218" height="18" as="geometry"/></mxCell><mxCell id="c20" value="LAN = 172.16.1.1 (IoT Wi-Fi)" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="328" y="651" width="204" height="18" as="geometry"/></mxCell><mxCell id="c21" value="IoT devices 172.16.1.0/24" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="339" y="774" width="182" height="18" as="geometry"/></mxCell><mxCell id="c22" value="Tailscale tunnel" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#c9d1d9;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="237" y="503" width="116" height="18" as="geometry"/></mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-4" edge="1" parent="1" source="c2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="120" width="290" x="285" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-5" edge="1" parent="1" source="c3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="95" width="260" x="110.5" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-6" edge="1" parent="1" source="c4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e8;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="95" width="259.5" x="490.25" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-7" edge="1" parent="1" source="c5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="130" width="330" x="264" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3bf;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="55" width="210" x="324.5" y="755.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="ISP Router: Calix" vertex="1">
+          <mxGeometry height="18" width="124" x="367.5" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="Gigaspire (EXOS)" vertex="1">
+          <mxGeometry height="18" width="116" x="371.5" y="197" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="(DHCP: trusted OFF, guest ON)" vertex="1">
+          <mxGeometry height="18" width="211" x="323.5" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="TRUSTED Wi-Fi" vertex="1">
+          <mxGeometry height="18" width="95" x="193" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="10.10.1.0/24" vertex="1">
+          <mxGeometry height="18" width="87" x="196" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="(laptop/phone + Tailscale client)" vertex="1">
+          <mxGeometry height="18" width="240" x="120" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="GUEST Wi-Fi" vertex="1">
+          <mxGeometry height="18" width="80" x="580" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="192.168.0.0/24" vertex="1">
+          <mxGeometry height="18" width="102" x="569" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="(isolated from trusted)" vertex="1">
+          <mxGeometry height="18" width="167" x="536" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="OpenWrt (IoT GW/AP +" vertex="1">
+          <mxGeometry height="18" width="146" x="357" y="591" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="Tailscale subnet router)" vertex="1">
+          <mxGeometry height="18" width="175" x="343" y="611" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="WAN = 192.168.0.x (guest side)" vertex="1">
+          <mxGeometry height="18" width="218" x="321" y="631" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="LAN = 172.16.1.1 (IoT Wi-Fi)" vertex="1">
+          <mxGeometry height="18" width="204" x="328" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;fontColor=#1e1e1e;align=center;verticalAlign=middle;" value="IoT devices 172.16.1.0/24" vertex="1">
+          <mxGeometry height="18" width="182" x="339" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=light-dark(#E6E6E6,#E6E6E6);align=center;verticalAlign=middle;" value="Tailscale tunnel" vertex="1">
+          <mxGeometry height="18" width="116" x="223" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-2" edge="1" parent="1" source="tPXGwGVYCV-d94tdB4Bj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.55;exitY=0.95;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-1" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="INTERNET" vertex="1">
+          <mxGeometry height="80" width="120" x="364" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="tPXGwGVYCV-d94tdB4Bj-3" edge="1" parent="1" source="c2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
